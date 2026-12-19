@@ -3,8 +3,8 @@
     "immoledger": {
       "type": "stdio",
       "command": "node",
-      "args": ["${PLUGIN_ROOT}/server/immoledger-mcp.mjs"],
-      "cwd": "${PLUGIN_ROOT}"
+      "args": ["./server/immoledger-mcp.mjs"],
+      "cwd": "."
     }
   }
 }
