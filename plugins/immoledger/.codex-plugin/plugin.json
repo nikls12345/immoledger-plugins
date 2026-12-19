@@ -1,6 +1,6 @@
 {
   "name": "immoledger",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Deinen ImmoLedger-Verwaltungsbestand in Codex und ChatGPT Desktop abfragen. Nur lesend; IBANs, Geburtsdaten, Telefonnummern und E-Mails werden verdeckt.",
   "author": {
     "name": "ImmoLedger",
