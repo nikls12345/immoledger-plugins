@@ -10,7 +10,7 @@ Claude Code / Codex / ChatGPT Desktop ──stdio──► node server/immoledge
 | `.agents/plugins/marketplace.json` | Marketplace für Codex und ChatGPT Desktop (mit `policy` und `category`) |
 | `plugins/immoledger/.claude-plugin/plugin.json` | Claude-Manifest, Option `datei` (`userConfig`, Typ `file`) |
 | `plugins/immoledger/.mcp.json` | MCP-Start für Claude Code: `${CLAUDE_PLUGIN_ROOT}`, `IMMOLEDGER_DATEI=${user_config.datei}` |
-| `plugins/immoledger/.codex-plugin/plugin.json`, `codex-mcp.json` | Codex-Manifest (`interface`), MCP-Start mit `${PLUGIN_ROOT}` |
+| `plugins/immoledger/.codex-plugin/plugin.json`, `codex-mcp.json` | Codex-Manifest (`interface`), MCP-Start mit relativen Pfaden und `cwd: "."` (Codex 19.12.2026 ersetzt `${PLUGIN_ROOT}` nicht; Arbeitsordner gilt relativ zum Plugin) |
 | `plugins/immoledger/server/immoledger-mcp.mjs` | Gebauter MCP aus dem Portal (`lib/mcp/server.ts`, `lokal/mcp-bauen.mts`), keine Abhängigkeiten |
 | `werkzeuge/aktualisieren.sh` | Server neu bauen und übernehmen |
 

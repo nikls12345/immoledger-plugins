@@ -8,7 +8,7 @@ Download von der Website. Nur lesend, Daten bleiben beim Kunden.
   (`.agents/plugins/marketplace.json`), Plugin `immoledger` mit beiden Manifesten, `claude plugin validate --strict` grün.
 
 ## In Arbeit
-- Lokal installieren und ausprobieren (Claude Code, Codex).
+- Lokal geprüft (19.12.2026): Installation in isoliertem Claude Code und Codex klappt, Server startet aus dem Plugin-Ordner. Offen: echtes Gespräch in deinem Claude Code / Codex, ChatGPT Desktop.
 
 ## Als Nächstes
 - Öffentliches GitHub-Repo `nikls12345/immoledger-plugins` (Entscheidung des Gründers).
