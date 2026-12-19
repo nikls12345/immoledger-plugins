@@ -1,0 +1,8 @@
+{
+  "name": "immoledger",
+  "owner": { "name": "ImmoLedger", "url": "https://immoledger.de" },
+  "metadata": { "description": "Plugins von ImmoLedger: den eigenen Verwaltungsbestand in Claude Code, Codex und ChatGPT Desktop abfragen." },
+  "plugins": [
+    { "name": "immoledger", "source": "./plugins/immoledger", "description": "Deinen ImmoLedger-Bestand abfragen – nur lesend." }
+  ]
+}

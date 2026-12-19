@@ -1,0 +1,33 @@
+{
+  "name": "immoledger",
+  "version": "1.0.0",
+  "description": "Deinen ImmoLedger-Verwaltungsbestand in Codex und ChatGPT Desktop abfragen. Nur lesend; IBANs, Geburtsdaten, Telefonnummern und E-Mails werden verdeckt.",
+  "author": {
+    "name": "ImmoLedger",
+    "url": "https://immoledger.de"
+  },
+  "homepage": "https://immoledger.de/ki-verbinden",
+  "repository": "https://github.com/nikls12345/immoledger-plugins",
+  "keywords": [
+    "immobilien",
+    "hausverwaltung",
+    "mieten",
+    "immoledger"
+  ],
+  "mcpServers": "./codex-mcp.json",
+  "interface": {
+    "displayName": "ImmoLedger",
+    "shortDescription": "Hausverwaltung abfragen",
+    "longDescription": "Liest deinen ImmoLedger-Bestand (full_backup_data.json in OneDrive unter Apps/ImmoLedger) und beantwortet Fragen zu Mietverhältnissen, Rückständen, Leerstand, Kaution, Terminen, Mängeln und Nebenkosten. Ändert nichts. Liegt die Datei woanders, die Umgebungsvariable IMMOLEDGER_DATEI setzen.",
+    "developerName": "ImmoLedger",
+    "category": "Productivity",
+    "capabilities": [],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png",
+    "websiteURL": "https://immoledger.de",
+    "supportURL": "https://immoledger.de/ki-verbinden",
+    "privacyPolicyURL": "https://immoledger.de/datenschutz",
+    "termsOfServiceURL": "https://immoledger.de/agb"
+  },
+  "license": "LicenseRef-ImmoLedger"
+}

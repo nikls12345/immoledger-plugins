@@ -1,0 +1,12 @@
+{
+  "name": "immoledger",
+  "interface": { "displayName": "ImmoLedger" },
+  "plugins": [
+    {
+      "name": "immoledger",
+      "source": "./plugins/immoledger",
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

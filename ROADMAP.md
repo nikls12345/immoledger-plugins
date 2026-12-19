@@ -1,0 +1,23 @@
+# Roadmap – ImmoLedger-Plugins
+
+Ziel: Kunden finden und installieren den ImmoLedger-MCP direkt in Claude Code, Codex und ChatGPT Desktop, ohne
+Download von der Website. Nur lesend, Daten bleiben beim Kunden.
+
+## Erledigt
+- 19.12.2026: Marketplace für Claude Code (`.claude-plugin/marketplace.json`) und Codex/ChatGPT Desktop
+  (`.agents/plugins/marketplace.json`), Plugin `immoledger` mit beiden Manifesten, `claude plugin validate --strict` grün.
+
+## In Arbeit
+- Lokal installieren und ausprobieren (Claude Code, Codex).
+
+## Als Nächstes
+- Öffentliches GitHub-Repo `nikls12345/immoledger-plugins` (Entscheidung des Gründers).
+- Einreichung im Anthropic-Verzeichnis: claude.ai/directory/manage → Submit new → Plugin bundle (bezahlter Plan, Prüfung).
+- Offizielle MCP Registry: npm-Paket mit `mcpName`, dann `mcp-publisher` (Konten macht der Gründer).
+
+## Ideen / später
+- OpenAI-Verzeichnis: lokale MCP-Server nur für freigegebene Partner – erst mit Ansprechpartner bei OpenAI.
+- Gemini CLI / Antigravity: Erweiterungsformat noch nicht geprüft.
+
+## Offene Entscheidungen
+- Lizenz: derzeit `LicenseRef-ImmoLedger` (Nutzung erlaubt, Weitergabe nicht). Offen wäre MIT.

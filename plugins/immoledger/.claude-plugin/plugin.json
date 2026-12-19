@@ -1,0 +1,27 @@
+{
+  "name": "immoledger",
+  "version": "1.0.0",
+  "description": "Deinen ImmoLedger-Verwaltungsbestand in Claude abfragen: Rückstände, Mieter, Leerstand, Kaution, Termine, Mängel, Nebenkosten. Nur lesend; IBANs, Geburtsdaten, Telefonnummern und E-Mails werden verdeckt.",
+  "author": {
+    "name": "ImmoLedger",
+    "url": "https://immoledger.de"
+  },
+  "homepage": "https://immoledger.de/ki-verbinden",
+  "repository": "https://github.com/nikls12345/immoledger-plugins",
+  "keywords": [
+    "immobilien",
+    "hausverwaltung",
+    "mieten",
+    "immoledger"
+  ],
+  "icon": "./assets/icon.png",
+  "userConfig": {
+    "datei": {
+      "type": "file",
+      "title": "ImmoLedger-Datei",
+      "description": "Die full_backup_data.json in deinem OneDrive, Ordner Apps/ImmoLedger. Leer lassen, wenn OneDrive am üblichen Ort synchronisiert.",
+      "required": false
+    }
+  },
+  "license": "LicenseRef-ImmoLedger"
+}
