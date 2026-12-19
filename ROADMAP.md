@@ -8,10 +8,10 @@ Download von der Website. Nur lesend, Daten bleiben beim Kunden.
   (`.agents/plugins/marketplace.json`), Plugin `immoledger` mit beiden Manifesten, `claude plugin validate --strict` grün.
 
 ## In Arbeit
+- 19.12.2026 erledigt: Repo öffentlich auf GitHub; Installation per `/plugin marketplace add nikls12345/immoledger-plugins` geprüft.
 - Lokal geprüft (19.12.2026): Installation in isoliertem Claude Code und Codex klappt, Server startet aus dem Plugin-Ordner. Offen: echtes Gespräch in deinem Claude Code / Codex, ChatGPT Desktop.
 
 ## Als Nächstes
-- Öffentliches GitHub-Repo `nikls12345/immoledger-plugins` (Entscheidung des Gründers).
 - Einreichung im Anthropic-Verzeichnis: claude.ai/directory/manage → Submit new → Plugin bundle (bezahlter Plan, Prüfung).
 - Offizielle MCP Registry: npm-Paket mit `mcpName`, dann `mcp-publisher` (Konten macht der Gründer).
 
