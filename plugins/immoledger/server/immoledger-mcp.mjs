@@ -5,7 +5,7 @@ import { join } from "node:path";
 import { createInterface } from "node:readline";
 import { parseArgs } from "node:util";
 
-// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/util.js
+// ../Portal-ki/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/util.js
 function getEnumValues(entries) {
 	const numericValues = Object.values(entries).filter((v) => typeof v === "number");
 	return Object.entries(entries).filter(([k, _]) => numericValues.indexOf(+k) === -1).map(([_, v]) => v);
@@ -540,7 +540,7 @@ function constantCatch(value) {
 	return fn;
 }
 
-// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/core.js
+// ../Portal-ki/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/core.js
 var _a$1;
 const _zodDesc = {
 	value: void 0,
@@ -647,7 +647,7 @@ function config(newConfig) {
 	return globalConfig;
 }
 
-// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/errors.js
+// ../Portal-ki/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/errors.js
 function _getMessage() {
 	const internals = this._zod;
 	internals.message ?? (internals.message = JSON.stringify(internals.def, jsonStringifyReplacer, 2));
@@ -762,7 +762,7 @@ function formatError(error, mapper = (issue) => issue.message) {
 	return fieldErrors;
 }
 
-// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/parse.js
+// ../Portal-ki/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/parse.js
 function finalizeParams(callee, params) {
 	return {
 		callee: params?.callee ?? callee,
@@ -965,7 +965,7 @@ const _safeDecodeAsync = (_Err) => async (schema, value, _ctx) => {
 	return _safeParseAsync(_Err)(schema, value, _ctx);
 };
 
-// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/regexes.js
+// ../Portal-ki/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/regexes.js
 /**
 * @deprecated CUID v1 is deprecated by its authors due to information leakage
 * (timestamps embedded in the id). Use {@link cuid2} instead.
@@ -1037,7 +1037,7 @@ const boolean$1 = /^(?:true|false)$/i;
 const lowercase = /^[^A-Z]*$/;
 const uppercase = /^[^a-z]*$/;
 
-// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/checks.js
+// ../Portal-ki/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/checks.js
 const $ZodCheck = /*@__PURE__*/ $constructor("$ZodCheck", (inst, def) => {
 	var _a;
 	inst._zod ?? (inst._zod = {});
@@ -1333,7 +1333,7 @@ const $ZodCheckOverwrite = /*@__PURE__*/ $constructor("$ZodCheckOverwrite", (ins
 	};
 });
 
-// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/doc.js
+// ../Portal-ki/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/doc.js
 var Doc = class {
 	constructor(args = [], closed = {}) {
 		this.content = [];
@@ -1367,14 +1367,14 @@ var Doc = class {
 	}
 };
 
-// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/versions.js
+// ../Portal-ki/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/versions.js
 const version = {
 	major: 4,
 	minor: 6,
 	patch: 7
 };
 
-// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/schemas.js
+// ../Portal-ki/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/schemas.js
 const $ZodType = /*@__PURE__*/ $constructor("$ZodType", (inst, def) => {
 	var _a;
 	inst ?? (inst = {});
@@ -2768,7 +2768,7 @@ function handleRefineResult(result, payload, input, inst) {
 	}
 }
 
-// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/memoizer.js
+// ../Portal-ki/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/memoizer.js
 var $ZodCyclicError = class extends Error {
 	constructor() {
 		super(`Cannot parse a reference cycle that closes through a transform`);
@@ -3021,7 +3021,7 @@ function isBackEdge(ctx, value) {
 	return backEdges !== void 0 && isRef(value) && backEdges.has(value);
 }
 
-// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/locales/en.js
+// ../Portal-ki/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/locales/en.js
 const error = () => {
 	const Sizable = {
 		string: {
@@ -3129,7 +3129,7 @@ function en_default() {
 	return { localeError: error() };
 }
 
-// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/registries.js
+// ../Portal-ki/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/registries.js
 var _a;
 var $ZodRegistry = class {
 	constructor() {
@@ -3176,7 +3176,7 @@ function registry() {
 (_a = globalThis).__zod_globalRegistry ?? (_a.__zod_globalRegistry = registry());
 const globalRegistry = globalThis.__zod_globalRegistry;
 
-// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/api.js
+// ../Portal-ki/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/api.js
 function snapshotChecks(def) {
 	if (def.checks) def.checks = [...def.checks];
 	return def;
@@ -3685,7 +3685,7 @@ function _check(fn, params) {
 	return ch;
 }
 
-// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/to-json-schema.js
+// ../Portal-ki/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/to-json-schema.js
 function assignProps(target, ...sources) {
 	for (const source of sources) for (const key of Reflect.ownKeys(source)) if (Object.prototype.propertyIsEnumerable.call(source, key)) assignProp(target, key, source[key]);
 	return target;
@@ -4130,7 +4130,7 @@ const createStandardJSONSchemaMethod = (schema, io, processors = {}) => (params)
 	return finalize(ctx, schema);
 };
 
-// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/json-schema-processors.js
+// ../Portal-ki/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/json-schema-processors.js
 const narrowMin = (agg, key, value) => {
 	if (agg[key] === void 0 || value > agg[key]) agg[key] = value;
 };
@@ -4776,7 +4776,7 @@ function toJSONSchema(input, params) {
 	return finalize(ctx, input);
 }
 
-// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/classic/errors.js
+// ../Portal-ki/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/classic/errors.js
 const _installedErrorProtos = /* @__PURE__ */ new WeakSet([Object.prototype, Error.prototype]);
 function _lazyMethod(proto, key, make) {
 	Object.defineProperty(proto, key, {
@@ -4826,7 +4826,7 @@ const initializer = (inst, issues) => {
 };
 const ZodRealError = /*@__PURE__*/ $constructor("ZodError", initializer, void 0, { Parent: Error });
 
-// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/classic/parse.js
+// ../Portal-ki/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/classic/parse.js
 const parse = /* @__PURE__ */ _parse(ZodRealError);
 const parseAsync = /* @__PURE__ */ _parseAsync(ZodRealError);
 const safeParse = /* @__PURE__ */ _safeParse(ZodRealError);
@@ -4840,7 +4840,7 @@ const safeDecode = /* @__PURE__ */ _safeDecode(ZodRealError);
 const safeEncodeAsync = /* @__PURE__ */ _safeEncodeAsync(ZodRealError);
 const safeDecodeAsync = /* @__PURE__ */ _safeDecodeAsync(ZodRealError);
 
-// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/classic/schemas.js
+// ../Portal-ki/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/classic/schemas.js
 function _ensureDefaultLocale() {
 	if (!globalConfig.localeError) config(en_default());
 }
@@ -5710,7 +5710,7 @@ function superRefine(fn, params) {
 	return _superRefine(fn, params);
 }
 
-// lib/calc/dates.ts
+// ../Portal-ki/lib/calc/dates.ts
 const EXCEL_EPOCH_UTC = Date.UTC(1899, 11, 30);
 const MS_PER_DAY = 864e5;
 function parseCellDate(value) {
@@ -5766,7 +5766,7 @@ function toIsoDate(date) {
 	return `${date.y}-${pad(date.m)}-${pad(date.d)}`;
 }
 
-// lib/calc/csvAuszug.ts
+// ../Portal-ki/lib/calc/csvAuszug.ts
 /** VBA-Trim: nur Leerzeichen, keine Tabs oder Umbrueche. */
 const vbaTrim = (s) => s.replace(/^ +| +$/g, "");
 /** TextNormal: Grossbuchstaben, Umlaute ausgeschrieben, doppelte Leerzeichen zusammengezogen. */
@@ -5980,7 +5980,7 @@ function leseStammZeile(roh, nr) {
 	};
 }
 
-// lib/calc/numbers.ts
+// ../Portal-ki/lib/calc/numbers.ts
 /**
 * Excel-Zellwert -> Zahl. Akzeptiert Zahlen sowie Text wie "1234.5",
 * "1234,5" oder "1.234,50"; alles andere (leer, "JA", "OFFEN") zaehlt als 0.
@@ -6027,7 +6027,7 @@ function toText(value) {
 	return String(value).trim();
 }
 
-// lib/calc/auszugDubletten.ts
+// ../Portal-ki/lib/calc/auszugDubletten.ts
 /**
 * Dublettenpruefung fuer einen hochgeladenen Kontoauszug - Nachbau der
 * zaehlenden Pruefung aus Mod_Import (Roadmap §1.2).
@@ -6204,7 +6204,7 @@ function pruefeDubletten(doc, buchungen, vorgemerkt) {
 	});
 }
 
-// lib/calc/vba.ts
+// ../Portal-ki/lib/calc/vba.ts
 /** Cells(r, n).Value: der Wert der Spalte mit dieser Nummer. */
 function zelle$1(tab, row, index) {
 	const key = tab.columns.find((c) => c.index === index)?.key;
@@ -6277,19 +6277,16 @@ function rund$4(x) {
 	return (d > .5 ? f + 1 : d < .5 ? f : f % 2 === 0 ? f : f + 1) / 100;
 }
 
-// lib/calc/importRegeln.ts
+// ../Portal-ki/lib/calc/importRegeln.ts
 /**
 * Wie der Kontoauszug-Import Abbuchungen erkennt: interne Umbuchungen und die Kostenkategorie - je
 * Bestand einstellbar im Blatt IMPORT_REGELN (nur Portal, die Mappe reicht es durch).
 *
-* Mod_Import (IstInterneUmbuchung, KostenKategorie) kennt neben allgemeinen Woertern wie STROM oder
-* WASSER feste Namen aus dem ersten Bestand: den Kontoinhaber und einzelne Dienstleister. Bei anderen
-* Kunden greifen sie nicht. Hier stehen fest nur noch die allgemeinen Woerter; Namen kommen aus dem Blatt.
-*
-* Fehlt das Blatt (Datei aus der Mappe, aeltere Portal-Datei), gilt `MAPPE_VORGABE` - genau die Namen,
-* die Mod_Import fest eingebaut hat. So erkennt jede bestehende Datei weiter dieselben Namen (zum Vorrang
-* siehe `kostenKategorie`). Ein neuer Bestand bringt das Blatt leer mit (lib/speicher/leererBestand.ts)
-* und erkennt nur die allgemeinen Woerter.
+* Fest im Code stehen nur allgemeine Woerter wie STROM oder WASSER. Namen (eigenes Konto, Dienstleister)
+* kommen ausschliesslich aus dem Blatt des Bestands - nie Namen eines Kunden im Code, denn der Code wird
+* ausgeliefert (Online-Portal, MCP, Plugins). Seit 19.12.2026 ist `MAPPE_VORGABE` deshalb leer: Fehlt das
+* Blatt, gelten nur die allgemeinen Woerter, und die Oberflaeche bittet, die eigenen Namen einzutragen.
+* Ein neuer Bestand bringt das Blatt leer mit (lib/speicher/leererBestand.ts).
 */
 const IMPORT_REGELN = "IMPORT_REGELN";
 /** Spalten im Blatt IMPORT_REGELN. */
@@ -6331,48 +6328,7 @@ const ALLGEMEINE_WOERTER = [
 /** Die Kategorien, die eine Regel setzen kann - in der Reihenfolge des Vorrangs. */
 const REGEL_KATEGORIEN = ALLGEMEINE_WOERTER.map(([k]) => k);
 /** Was Mod_Import fest kennt, ohne die allgemeinen Woerter - gilt, solange das Blatt fehlt. */
-const MAPPE_VORGABE = [
-	{
-		art: "EIGENES_KONTO",
-		begriff: "GASHBIN",
-		kategorie: ""
-	},
-	{
-		art: "KATEGORIE",
-		begriff: "RHEINENERGIE",
-		kategorie: "Strom"
-	},
-	{
-		art: "KATEGORIE",
-		begriff: "GVG",
-		kategorie: "Gas / Heizung"
-	},
-	{
-		art: "KATEGORIE",
-		begriff: "HAUSFIX",
-		kategorie: "Hausmeister"
-	},
-	{
-		art: "KATEGORIE",
-		begriff: "HW ES",
-		kategorie: "Hausmeister"
-	},
-	{
-		art: "KATEGORIE",
-		begriff: "KAMPHUES",
-		kategorie: "Verwaltung"
-	},
-	{
-		art: "KATEGORIE",
-		begriff: "ASSMANN",
-		kategorie: "Schädlingsbekämpfung"
-	},
-	{
-		art: "KATEGORIE",
-		begriff: "BELLINGHAUSEN",
-		kategorie: "Reparatur"
-	}
-];
+const MAPPE_VORGABE = [];
 const artVon = (v) => {
 	const a = toText(v).trim().toUpperCase();
 	return REGEL_ARTEN.includes(a) ? a : null;
@@ -6425,7 +6381,7 @@ function istInterneUmbuchung(r, name, buchungstext, zweck) {
 * REGEL_KATEGORIEN weiter vorn steht.
 *
 * Mod_Import prueft die eingebauten Namen im selben Durchgang wie die allgemeinen Woerter. Steht im
-* Text beides, kann die Mappe deshalb anders einordnen (etwa HAUSFIX mit „Heizung“ als Gas / Heizung) -
+* Text beides, kann die Mappe deshalb anders einordnen (etwa ein Hausmeisterdienst mit „Heizung“ im Text als Gas / Heizung) -
 * im Excel-Betrieb ist das nur Vorschau, gebucht wird dort nach der Mappe.
 */
 function kostenKategorie(r, txt) {
@@ -6437,7 +6393,7 @@ function kostenKategorie(r, txt) {
 /** Eine Gutschrift von einem bekannten Kostengläubiger (Erstattung) - keine Miete. */
 const istKostenGlaeubiger = (r, txt) => kostenKategorie(r, txt) !== "Sonstiges";
 
-// lib/calc/umsatzsteuer.ts
+// ../Portal-ki/lib/calc/umsatzsteuer.ts
 const UST_BLATT = "UST_OPTION";
 const U = {
 	mv: 1,
@@ -6512,14 +6468,14 @@ function steuerAusBrutto(brutto, satz) {
 	return satz > 0 ? Math.round((brutto - brutto / (1 + satz / 100)) * 100) / 100 : 0;
 }
 
-// lib/calc/nebenkosten/blaetter.ts
+// ../Portal-ki/lib/calc/nebenkosten/blaetter.ts
 function nkBlatt(doc, name) {
 	const t = doc.sheets[name];
 	if (!t || typeof t !== "object" || !Array.isArray(t.rows) || !Array.isArray(t.columns)) return void 0;
 	return t;
 }
 
-// lib/calc/nebenkosten/vorauszahlung.ts
+// ../Portal-ki/lib/calc/nebenkosten/vorauszahlung.ts
 function buildNkVorausIndex(doc) {
 	const index = /* @__PURE__ */ new Map();
 	index.ust = buildUstIndex(doc);
@@ -6564,7 +6520,7 @@ function nkImMonat(index, objNr, einzelwert, y, m) {
 	return hist > 0 ? hist : einzelwert;
 }
 
-// lib/calc/tenancy.ts
+// ../Portal-ki/lib/calc/tenancy.ts
 /**
 * Soll-Berechnung je Mietverhaeltnis und Monat. Die Regeln sind am
 * Excel-Dashboard (Zeitraum 2025) kalibriert und treffen dessen Werte fuer
@@ -6686,7 +6642,7 @@ function sollTgSpotImMonat(spot, y, m, nkVoraus) {
 	return monthFraction(spot.start, spot.end, y, m) * spot.kosten * ustFaktor(nkVoraus?.ust, spot.mv.id, y, m);
 }
 
-// lib/calc/nebenkosten/vorauszahlungIst.ts
+// ../Portal-ki/lib/calc/nebenkosten/vorauszahlungIst.ts
 /**
 * Die Vorauszahlungen, die der Mieter TATSAECHLICH geleistet hat.
 *
@@ -6893,7 +6849,7 @@ function nkUebernommen(index, mvId, y, m) {
 	return index?.get(`${toText(mvId).trim().toUpperCase()}|${y}|${m}`) ?? 0;
 }
 
-// lib/calc/objekte.ts
+// ../Portal-ki/lib/calc/objekte.ts
 /**
 * Eine Wohnung und ihre Mietverhaeltnisse zusammenbringen.
 *
@@ -7041,7 +6997,7 @@ function stellplatzInGebrauch(doc, nr) {
 	return null;
 }
 
-// lib/calc/verzug.ts
+// ../Portal-ki/lib/calc/verzug.ts
 /**
 * Rueckstand je Mietverhaeltnis - Nachbau von Mod_Verzug.bas (VzMvAuswerten,
 * VerzugStandFuerMv). Basis fuers Mahnwesen; dieselben Zahlen wie der
@@ -7536,7 +7492,7 @@ function auffaellig(stand) {
 	return stand.offen > CENT$2 || stand.offen < -.01 || stand.spaetAnz >= SPAET_MINDEST;
 }
 
-// lib/calc/zuordnung.ts
+// ../Portal-ki/lib/calc/zuordnung.ts
 /**
 * Zuordnungsvorschlag fuer eine Auszugszeile - Nachbau von Mod_Import:
 * MvFinden (5 Stufen), MvFindenArchiv, Zielmonat, die Einordnung als Miete,
@@ -8188,7 +8144,7 @@ function vorschlagFuer(ctx, b, zuweisung) {
 	};
 }
 
-// lib/calc/weg/stammdaten.ts
+// ../Portal-ki/lib/calc/weg/stammdaten.ts
 /**
 * WEG-Verwaltung, Stammdaten (W1): Gemeinschaften, Eigentümer mit
 * Miteigentumsanteilen und der Wirtschaftsplan.
@@ -8411,7 +8367,7 @@ function planSoll(zeilen, weg, jahr, objNr) {
 	};
 }
 
-// lib/calc/weg/hausgeld.ts
+// ../Portal-ki/lib/calc/weg/hausgeld.ts
 /**
 * WEG-Verwaltung W5: Hausgeldzahlungen der Eigentümer und Rückstände.
 *
@@ -8495,7 +8451,7 @@ function hausgeldStand(doc, weg, jahr, heute = todayDate()) {
 	});
 }
 
-// lib/calc/importProtokoll.ts
+// ../Portal-ki/lib/calc/importProtokoll.ts
 /**
 * Das IMPORT-Protokoll im Portal: Zeilen lesen, Status deuten, und welche
 * Nachbearbeitung zu welcher Zeile passt - dieselbe Menue-Logik wie
@@ -8845,7 +8801,7 @@ function planStimmt(betrag, teile) {
 	return teile.length > 0 && teile.every((t) => t.betrag > 0 && t.monat >= 1 && t.monat <= 12) && Math.abs(summe - Math.abs(betrag)) < .01;
 }
 
-// lib/calc/instandhaltung.ts
+// ../Portal-ki/lib/calc/instandhaltung.ts
 /**
 * Prueffristen und Maengel - die Auswertung hinter dem Instandhaltungs-Tab
 * (Mod_Instandhaltung.bas, Mod_Maengel.bas).
@@ -8947,7 +8903,7 @@ function haeuserDerFrist(plan) {
 }
 const istOffen = (mangel) => toText(mangel.Status).toUpperCase() === "OFFEN";
 
-// lib/calc/mvAnlegen.ts
+// ../Portal-ki/lib/calc/mvAnlegen.ts
 /**
 * Ein neues Mietverhaeltnis anlegen - die Regeln aus MV_NeuOderUpdate,
 * ObjektAutoFill und GeneriereID.
@@ -9237,7 +9193,7 @@ function leereEingabe() {
 	};
 }
 
-// lib/calc/hausbild.ts
+// ../Portal-ki/lib/calc/hausbild.ts
 const BAUFORMEN = {
 	MEHRFAMILIENHAUS: "Mehrfamilienhaus",
 	REIHENHAUS: "Reihenhaus",
@@ -9256,7 +9212,7 @@ function bauformAus(wert) {
 	return null;
 }
 
-// lib/kern/blatt.ts
+// ../Portal-ki/lib/kern/blatt.ts
 /** Schluessel der Spalte mit dieser Nummer (1-basiert wie in Excel). */
 function spalte(tab, index) {
 	const key = tab.columns.find((c) => c.index === index)?.key;
@@ -9409,7 +9365,7 @@ function portalBlattSicher(doc, name, koepfe) {
 	return tab;
 }
 
-// lib/kern/blattNamen.ts
+// ../Portal-ki/lib/kern/blattNamen.ts
 /**
 * Wie die Blaetter der Datei in der Oberflaeche heissen - fuer Meldungen.
 *
@@ -9453,7 +9409,7 @@ const spaltenFehlen = (blatt, spalten) => `Im Bereich ${blattName(blatt)} fehlen
 /** Die Zeile, die bearbeitet werden sollte, ist inzwischen weg (etwa an anderer Stelle geloescht). */
 const zeileWeg = (blatt, was = "Der Eintrag") => `${was} steht nicht mehr unter ${blattName(blatt)} – vermutlich an anderer Stelle geändert. Bitte neu laden.`;
 
-// lib/kern/gemeinsam.ts
+// ../Portal-ki/lib/kern/gemeinsam.ts
 /**
 * Bausteine des Buchungskerns, die Import (kontoauszug.ts) und die
 * Nachbearbeitungen (vorgaenge.ts) gemeinsam nutzen - jeweils ein Nachbau der
@@ -9876,7 +9832,7 @@ function heute(umgebung) {
 	return parseCellDate(umgebung.zeitstempel.slice(0, 10));
 }
 
-// lib/kern/umsatzsteuer.ts
+// ../Portal-ki/lib/kern/umsatzsteuer.ts
 /**
 * Buchungskern: Umsatzsteuer-Option je Mietverhaeltnis (Blatt UST_OPTION,
 * nur Portal) - siehe lib/calc/umsatzsteuer.ts.
@@ -9908,7 +9864,7 @@ function optionenAnObjekt(doc, objNr) {
 	return [...letzte.values()].filter((s) => s.satz > 0).map((s) => s.id);
 }
 
-// lib/kern/objekte.ts
+// ../Portal-ki/lib/kern/objekte.ts
 /**
 * Buchungskern: Wohnungen im Blatt OBJEKTE anlegen und aendern - das Haus als
 * Ganzes nach Mod_Hausanlegen.HausAnlegen (VBA, Stand 16.09.2026), die
@@ -10510,7 +10466,7 @@ function stellplaetzeAnlegen(doc, e, umgebung) {
 	};
 }
 
-// lib/calc/mahnwesen.ts
+// ../Portal-ki/lib/calc/mahnwesen.ts
 /**
 * Mahnstufen und Fristen - Nachbau von Mod_Mahnung.bas.
 *
@@ -10673,7 +10629,7 @@ function fristBis(stufe, datum) {
 	};
 }
 
-// lib/calc/minderung.ts
+// ../Portal-ki/lib/calc/minderung.ts
 /**
 * Mietminderungen - die Regeln hinter dem Minderungs-Dialog im NEU-Tab
 * (Mod_Mietmindeurng.MinderungAnlegen).
@@ -10777,7 +10733,7 @@ function belegteMonate(bestand, von, bis) {
 	});
 }
 
-// lib/format.ts
+// ../Portal-ki/lib/format.ts
 /** Zentrale Formatierungs-Helfer — alle Zahlen im Portal gehen hier durch. */
 const currencyFormatter = new Intl.NumberFormat("de-DE", {
 	style: "currency",
@@ -10826,7 +10782,7 @@ function formatCellDate(value) {
 	return `${pad(date.d)}.${pad(date.m)}.${date.y}`;
 }
 
-// lib/rowKey.ts
+// ../Portal-ki/lib/rowKey.ts
 const KEY_FIELDS = {
 	DATEN: ["id"],
 	ARCHIV: ["id"],
@@ -10871,7 +10827,7 @@ function normalizeKeyPart(value) {
 	return String(value).trim();
 }
 
-// lib/lookups.ts
+// ../Portal-ki/lib/lookups.ts
 function mieterName(mv) {
 	if (!mv) return "—";
 	return [[toText(mv.vorn), toText(mv.nach)].filter(Boolean).join(" "), [toText(mv.vorn2), toText(mv.nach2)].filter(Boolean).join(" ")].filter(Boolean).join(" & ") || mv.id;
@@ -10880,7 +10836,7 @@ function mvIndex(doc) {
 	return new Map([...doc.sheets.DATEN.rows, ...doc.sheets.ARCHIV.rows].map((mv) => [mv.id, mv]));
 }
 
-// lib/calc/kaution.ts
+// ../Portal-ki/lib/calc/kaution.ts
 /**
 * Kautionsuebersicht - die Auswertung hinter dem KAUTION-Tab
 * (Mod_Kaution.KautionUebersichtAktualisieren).
@@ -11093,7 +11049,7 @@ function kautionsZeilen(doc, filter = "alle", heute = todayDate()) {
 	return zeilen.sort((a, b) => reihenfolge.indexOf(a.haus) - reihenfolge.indexOf(b.haus));
 }
 
-// lib/mvFelder.ts
+// ../Portal-ki/lib/mvFelder.ts
 const STATUS = [
 	"IN HOUSE",
 	"AUSZUG",
@@ -11503,7 +11459,7 @@ const istAenderbar = (key) => {
 	return feld !== void 0 && !feld.gesperrt;
 };
 
-// lib/calc/mvAenderung.ts
+// ../Portal-ki/lib/calc/mvAenderung.ts
 /**
 * Ein Mietverhaeltnis aendern - die Pruefungen aus MV_NeuOderUpdate.
 *
@@ -11679,7 +11635,7 @@ function ueberschneidet(vonA, bisA, vonB, bisB) {
 	return true;
 }
 
-// lib/calc/nebenkosten/belege.ts
+// ../Portal-ki/lib/calc/nebenkosten/belege.ts
 /**
 * Kosten ohne Kontobuchung.
 *
@@ -11729,7 +11685,7 @@ const ZAHLUNGSWEGE = [
 const istZahlungsweg = (v) => ZAHLUNGSWEGE.some((z) => z.value === v);
 const zahlungswegText = (v) => ZAHLUNGSWEGE.find((z) => z.value === v)?.label ?? v;
 
-// lib/calc/nebenkosten/steuer35a.ts
+// ../Portal-ki/lib/calc/nebenkosten/steuer35a.ts
 /**
 * § 35a EStG: haushaltsnahe Dienstleistungen und Handwerkerleistungen.
 *
@@ -11779,7 +11735,7 @@ function art35a(wert) {
 	return ARTEN_35A.includes(t) ? t : "";
 }
 
-// lib/calc/nebenkosten/daten.ts
+// ../Portal-ki/lib/calc/nebenkosten/daten.ts
 function zeilen(doc, name, ab = 2) {
 	const tab = nkBlatt(doc, name);
 	return tab ? tab.rows.filter((r) => r._row >= ab).map((r) => ({
@@ -11966,7 +11922,7 @@ function umlageSummen(umlage) {
 	return [...m.values()].sort((a, b) => a.position.localeCompare(b.position, "de", { numeric: true }));
 }
 
-// lib/calc/mahnforderung.ts
+// ../Portal-ki/lib/calc/mahnforderung.ts
 const cent = (betrag) => Math.round(betrag * 100);
 function gueltigesBriefdatum(datum, heute = todayDate()) {
 	if (!datum || dateKey(datum) > dateKey(heute)) return false;
@@ -12025,7 +11981,7 @@ function mietforderungen(doc, mv, kontext, datum, heute = todayDate()) {
 	return ergebnis;
 }
 
-// lib/calc/bankformat.ts
+// ../Portal-ki/lib/calc/bankformat.ts
 /**
 * Bankformate erkennen und in das Stammformat bringen.
 *
@@ -12663,7 +12619,7 @@ function buchungenAusDatei(datei) {
 	};
 }
 
-// lib/kern/bankauszug.ts
+// ../Portal-ki/lib/kern/bankauszug.ts
 /**
 * Buchungskern: Kontoauszug einlesen - Nachbau von
 * Mod_Import.KontoauszugImportieren (VBA, Stand 19.09.2026).
@@ -13225,7 +13181,7 @@ function reportGutschriftZeile(imp, z, b, name, kategorie, zeitstempel) {
 	setze(imp, z, P$1.status, "Gutschrift");
 }
 
-// lib/webActions.ts
+// ../Portal-ki/lib/webActions.ts
 /** Mehr Zeilen je Auszug nimmt das Portal nicht an (Roadmap §5 "Groesse"). */
 const MAX_AUSZUG_ZEILEN = 2e3;
 function erzeugeMahnungAction(eingabe, at, id) {
@@ -13332,7 +13288,7 @@ function vorgemerktHinweis(imPortalBetrieb) {
 	return imPortalBetrieb ? "wird beim Speichern gebucht" : "wird beim nächsten Abgleich in Excel gebucht";
 }
 
-// lib/chat/kontoauszug.ts
+// ../Portal-ki/lib/chat/kontoauszug.ts
 const CSV_MAX_BYTES = 0xa00000;
 const schema = object({
 	name: string().min(1).max(255),
@@ -13428,7 +13384,7 @@ const KONTOAUSZUG_WERKZEUG = {
 	}
 };
 
-// lib/calc/nebenkosten/personen.ts
+// ../Portal-ki/lib/calc/nebenkosten/personen.ts
 function buildPersonenIndex(doc) {
 	const index = /* @__PURE__ */ new Map();
 	const tab = nkBlatt(doc, "NK_PERSONEN");
@@ -13549,7 +13505,7 @@ function personenAmStichtag(mv, stichtag, index) {
 	return Math.max(1, gesamt - erfasst) + aktiv;
 }
 
-// lib/calc/nebenkosten/verbrauch.ts
+// ../Portal-ki/lib/calc/nebenkosten/verbrauch.ts
 /** Spalten in NK_ZAEHLER. */
 const Z$1 = {
 	einheit: 1,
@@ -13684,7 +13640,7 @@ function ueberschneidung(aVon, aBis, bVon, bBis) {
 }
 const tagNr$1 = (d) => Date.UTC(d.y, d.m - 1, d.d) / 864e5;
 
-// lib/calc/nebenkosten/heizung.ts
+// ../Portal-ki/lib/calc/nebenkosten/heizung.ts
 /**
 * Angaben zur Heizanlage je Wirtschaftseinheit und Jahr (Blatt NK_HEIZ, nur
 * Portal) und was aus ihnen folgt:
@@ -13828,7 +13784,7 @@ function co2Aufteilung(a, flaeche) {
 	};
 }
 
-// lib/calc/nebenkosten/umlageVertrag.ts
+// ../Portal-ki/lib/calc/nebenkosten/umlageVertrag.ts
 /**
 * Umlageschlüssel aus dem Mietvertrag (W6), nur Portal.
 *
@@ -13854,7 +13810,7 @@ function flaecheVereinbart(doc) {
 	return new Set((tab?.rows ?? []).map((r) => toText(zelle$1(tab, r, FV.mv)).trim().toUpperCase()).filter(Boolean));
 }
 
-// lib/calc/weg/schluessel.ts
+// ../Portal-ki/lib/calc/weg/schluessel.ts
 /**
 * Abweichende Verteilerschlüssel einer Gemeinschaft je Kostenart.
 *
@@ -13926,7 +13882,7 @@ function regelFuer(regeln, weg, jahr, position, text) {
 	return regeln.filter((r) => r.weg.toUpperCase() === weg.toUpperCase() && r.abJahr <= jahr && (!r.position || posNummer$2(r.position) === nr) && (r.suchbegriff ? heu !== void 0 && heu.includes(r.suchbegriff.toLowerCase()) : true)).sort((a, b) => Number(!!b.suchbegriff) - Number(!!a.suchbegriff) || Number(!!b.position) - Number(!!a.position) || b.abJahr - a.abJahr)[0];
 }
 
-// lib/calc/weg/verwalter.ts
+// ../Portal-ki/lib/calc/weg/verwalter.ts
 const VA_BLATT = "WEG_VA";
 const V$1 = {
 	obj: 1,
@@ -14033,7 +13989,7 @@ function verwalterabrechnungen(doc) {
 	return ergebnis.sort((a, b) => b.jahr - a.jahr || a.objNr.localeCompare(b.objNr, "de", { numeric: true }));
 }
 
-// lib/calc/nebenkosten/vorschau.ts
+// ../Portal-ki/lib/calc/nebenkosten/vorschau.ts
 /**
 * Nebenkosten-Vorschau - Nachbau von Mod_Nebenkosten.NkVorschau mit
 * NkKostenSammeln, NkAnteilPosition, NkNutzungstage, NkVorauszahlungJahr,
@@ -14790,7 +14746,7 @@ function nkVorschau(doc, einheit, jahr, nkVoraus, opt = {}) {
 	};
 }
 
-// lib/calc/nebenkosten/adressen.ts
+// ../Portal-ki/lib/calc/nebenkosten/adressen.ts
 /**
 * Welche Adressen es im Bestand gibt und was an ihnen haengt.
 *
@@ -14859,7 +14815,7 @@ function objekteDerEinheit(doc, name) {
 	})).sort((a, b) => a.objNr.localeCompare(b.objNr, "de", { numeric: true }));
 }
 
-// lib/calc/weg/konto.ts
+// ../Portal-ki/lib/calc/weg/konto.ts
 /**
 * WEG-Verwaltung W3: Erhaltungsrücklage, Einnahmen und Vermögensbericht.
 *
@@ -15007,7 +14963,7 @@ function vermoegenZum(doc, weg, jahr) {
 	return [...letzte.values()];
 }
 
-// lib/calc/weg/abrechnung.ts
+// ../Portal-ki/lib/calc/weg/abrechnung.ts
 const rund = (x) => Math.round(x * 100) / 100;
 const posNummer = (pos) => {
 	const m = /^\d+/.exec(pos.trim());
@@ -15350,7 +15306,7 @@ const fmtEuro = (x) => `${x.toLocaleString("de-DE", {
 	maximumFractionDigits: 2
 })} €`;
 
-// lib/calc/weg/lauf.ts
+// ../Portal-ki/lib/calc/weg/lauf.ts
 /**
 * Jahresstatus der WEG-Abrechnung (W4): Entwurf → beschlossen → verschickt.
 *
@@ -15408,7 +15364,7 @@ function wegLauf(doc, weg, jahr) {
 	};
 }
 
-// lib/chat/kernWerkzeug.ts
+// ../Portal-ki/lib/chat/kernWerkzeug.ts
 function schreiben(id, titel, beschreibung, schema, vorbereiten) {
 	return {
 		id,
@@ -15435,7 +15391,7 @@ function schreiben(id, titel, beschreibung, schema, vorbereiten) {
 	};
 }
 
-// lib/kern/nkStammdaten.ts
+// ../Portal-ki/lib/kern/nkStammdaten.ts
 /**
 * Buchungskern: die Nebenkosten-Stammdaten bearbeiten - Nachbau der
 * Bearbeitungswege aus Mod_Nebenkosten (VBA, Stand 19.09.2026):
@@ -16023,7 +15979,7 @@ function externZeilen(doc, einheit, jahr) {
 	}));
 }
 
-// lib/kern/weg.ts
+// ../Portal-ki/lib/kern/weg.ts
 /**
 * Buchungskern: WEG-Stammdaten (W1) - Gemeinschaften, Eigentümer mit MEA und
 * der Wirtschaftsplan. Die Blätter führt nur das Portal (siehe
@@ -16145,7 +16101,7 @@ function wegAbrechnungBeschliessen(doc, weg, jahr, beschlossenAm, umgebung) {
 	return { bericht: `Jahresabrechnung ${jahr} beschlossen am ${datumText$5(tag)} und eingefroren.` };
 }
 
-// lib/chat/weg.ts
+// ../Portal-ki/lib/chat/weg.ts
 const text$9 = string().trim().min(1);
 const auswahl$1 = object({
 	weg: text$9,
@@ -16295,7 +16251,7 @@ const WEG_WERKZEUGE = [
 	})
 ];
 
-// lib/kern/nkZaehler.ts
+// ../Portal-ki/lib/kern/nkZaehler.ts
 /**
 * Buchungskern: Zaehlerstaende erfassen (Blatt NK_ZAEHLER).
 *
@@ -16365,7 +16321,7 @@ function nkZaehlerSetzen(doc, zeilenNr, felder, umgebung) {
 	return { bericht: `${objNr}: ${menge.toLocaleString("de-DE")} ${MASSEINHEIT[art]} ${art.toLowerCase()} für ${jahr}` };
 }
 
-// lib/kern/nkBelege.ts
+// ../Portal-ki/lib/kern/nkBelege.ts
 /**
 * Buchungskern: Kosten ohne Kontobuchung in der Umlage erfassen (nur Portal).
 *
@@ -16490,7 +16446,7 @@ function nkBelegAnlegen(doc, felder, umgebung) {
 	};
 }
 
-// lib/kern/nebenkosten.ts
+// ../Portal-ki/lib/kern/nebenkosten.ts
 /**
 * Buchungskern: eine Zahlung auf eine Nebenkostenabrechnung buchen und wieder
 * loesen - Nachbau von Mod_Import.ImpWebNkAusgleich / ImpWebNkLoesen samt der
@@ -16625,7 +16581,7 @@ function nkAbrFuerMv(doc, mvId, jahr, richtung) {
 	return { fehler: `Mehrere offene Abrechnungen fuer ${mvId} (${treffer.join(", ")}) - bitte das Jahr angeben` };
 }
 
-// lib/kern/nkAbrechnung.ts
+// ../Portal-ki/lib/kern/nkAbrechnung.ts
 /**
 * Buchungskern: Nebenkostenabrechnung einfrieren - Nachbau von
 * Mod_Nebenkosten.NkAbrechnungErstellen (VBA, Stand 19.09.2026).
@@ -16912,7 +16868,7 @@ function nkAbrechnungEinfrieren(doc, einheit, jahr, umgebung, opt = {}) {
 	return e;
 }
 
-// lib/kern/nkUebernahme.ts
+// ../Portal-ki/lib/kern/nkUebernahme.ts
 /**
 * Buchungskern: Kosten in die Umlage uebernehmen - Nachbau von
 * Mod_Nebenkosten.NkKostenUebernehmen mit NkZeileAusKosten,
@@ -16989,7 +16945,7 @@ function betragPasst(tab, r, betrag) {
 }
 /**
 * Gilt die Regel fuer diese Einheit? Leer heisst: fuer alle. Sonst eine mit
-* Komma getrennte Liste - "rheinenergie ist nicht umlagefaehig" soll nicht still
+* Komma getrennte Liste - "Stadtwerke ist nicht umlagefaehig" soll nicht still
 * fuer jedes Haus gelten, das spaeter dazukommt.
 */
 function gilt(tab, r, einheit) {
@@ -17130,7 +17086,7 @@ function regelVorschlag(doc, empf, zweck, kategorie, einheit, idx = einheitIndex
 }
 /**
 * Das Abrechnungsjahr aus dem Verwendungszweck: nennt er das Jahr vor der
-* Buchung, gehoert die Buchung dorthin - "HW ES 19 f. 12.2024", "Abr.2024",
+* Buchung, gehoert die Buchung dorthin - "HW 19 f. 12.2024", "Abr.2024",
 * "Jahresabrechnung fuer 2024", "F122024", jeweils im Januar 2025 bezahlt.
 *
 * Bewusst nur das Vorjahr: Jahresabrechnungen, Nachzahlungen und Dezember-
@@ -17227,7 +17183,7 @@ function nkKostenUebernehmen(doc, auswahl, umgebung) {
 	return e;
 }
 
-// lib/chat/nebenkosten.ts
+// ../Portal-ki/lib/chat/nebenkosten.ts
 /** Nebenkosten im Assistenten. Die Berechnung und die Änderungen laufen über den vorhandenen Kern. */
 const pflicht = string().trim().min(1);
 const optional = string().trim().optional();
@@ -17913,7 +17869,7 @@ function objektInEinheit(doc, nr, einheit) {
 	return !!objekt && !!e && e.adressen.some((a) => nkNorm$1(objekt.Adresse) === nkNorm$1(a));
 }
 
-// lib/chat/hausUmbenennen.ts
+// ../Portal-ki/lib/chat/hausUmbenennen.ts
 function pruefen(doc, args) {
 	const namen = [...new Set((doc.sheets.OBJEKTE?.rows ?? []).map((r) => String(r.Haus ?? "").trim()).filter(Boolean))];
 	const alt = args.haus.trim();
@@ -17948,7 +17904,7 @@ const hausUmbenennenLauf = (args) => (doc, umgebung) => {
 	return "fehler" in p ? p : hausAendern(doc, p.alt, { haus: p.neu }, umgebung);
 };
 
-// lib/calc/dokumente.ts
+// ../Portal-ki/lib/calc/dokumente.ts
 /**
 * Dokumente (Vertraege, Pruefberichte, Rechnungen) - nur im Portal.
 *
@@ -18012,7 +17968,7 @@ function belegFehlt(z, anzahl) {
 	return z.umlagefaehig && Math.abs(z.betrag) >= .005 && !anzahl.get(z.schluessel.trim().toUpperCase());
 }
 
-// lib/calc/vertragsende.ts
+// ../Portal-ki/lib/calc/vertragsende.ts
 /**
 * Anstehende Uebergaben - die Auswertung hinter dem VERTRAGSENDE-Tab
 * (Mod_Vertragsende.VertragsendeAktualisieren).
@@ -18135,7 +18091,7 @@ function uebergaben(doc, fenster = 90, heute = todayDate()) {
 	};
 }
 
-// lib/hilfe/artikel.ts
+// ../Portal-ki/lib/hilfe/artikel.ts
 const IM_EXCEL_ANLEGEN = "Im Excel-Betrieb wird das in der Mappe angelegt – das Portal zeigt es nach dem nächsten Abgleich.";
 const IM_EXCEL_VORMERKEN = "Im Excel-Betrieb merkt das Portal den Vorgang nur vor; gebucht wird beim nächsten Abgleich in der Mappe.";
 const HILFE_ARTIKEL = [
@@ -20282,7 +20238,7 @@ function hilfeArtikel(id) {
 	return NACH_ID$2.get(id);
 }
 
-// lib/hilfe/suche.ts
+// ../Portal-ki/lib/hilfe/suche.ts
 /**
 * Die lokale Suche des Hilfe-Assistenten: eine Frage in Alltagssprache → die
 * passenden Artikel (artikel.ts). Läuft ganz im Browser, ohne Server.
@@ -20578,7 +20534,7 @@ function suchen(frage, { excelBetrieb, hoechstens = 3 }) {
 	return treffer.sort((a, b) => b.punkte - a.punkte).slice(0, hoechstens);
 }
 
-// lib/hilfe/ziele.ts
+// ../Portal-ki/lib/hilfe/ziele.ts
 const Z = (z) => z;
 const HILFE_ZIELE = [
 	Z({
@@ -21132,7 +21088,7 @@ function zielAdresse(z, aktuell) {
 	return params.size ? `${pfad}?${params}` : pfad;
 }
 
-// lib/kern/firmen.ts
+// ../Portal-ki/lib/kern/firmen.ts
 /**
 * Buchungskern: Dienstleister im Blatt FIRMEN anlegen, aendern und entfernen.
 *
@@ -21265,7 +21221,7 @@ function firmaEntfernen(doc, zeilenNr, umgebung) {
 	return { bericht: `${name} entfernt` };
 }
 
-// lib/kern/instandhaltung.ts
+// ../Portal-ki/lib/kern/instandhaltung.ts
 /**
 * Buchungskern: Prueffristen (INSTANDHALTUNG_DATEN) und Auftraege
 * (MAENGEL_DATEN) anlegen und aendern - Nachbau von
@@ -21685,7 +21641,7 @@ function terminWarnung(doc, objNr, termin, eigeneZeile) {
 	return `Am ${toIsoDate(tag)} ist an ${objNr} schon ein Auftrag offen: ${andere.map((r) => text$3(zelleKopf(tab, r, "Art"))).join(", ")}.`;
 }
 
-// lib/calc/kalender.ts
+// ../Portal-ki/lib/calc/kalender.ts
 /**
 * Kalender: alles mit Datum an einem Ort - Ein- und Auszuege, Prueffristen,
 * Kuendigungsstichtage der Dienstleistervertraege und Handwerkertermine.
@@ -21942,7 +21898,7 @@ function fmt(d) {
 	return `${String(d.d).padStart(2, "0")}.${String(d.m).padStart(2, "0")}.${d.y}`;
 }
 
-// lib/kern/stammdaten.ts
+// ../Portal-ki/lib/kern/stammdaten.ts
 /** Datumsfelder in DATEN - Text "YYYY-MM-DD" wie im Export. */
 const DATUMSFELDER = /* @__PURE__ */ new Set([
 	"beginn",
@@ -22026,10 +21982,10 @@ const ERLAUBT = /* @__PURE__ */ new Set([
 	...Array.from({ length: 12 }, (_, i) => [`s${i + 1}d`, `s${i + 1}e`]).flat()
 ]);
 
-// lib/kern/webBetrieb.ts
+// ../Portal-ki/lib/kern/webBetrieb.ts
 const imPortalBetrieb = (doc) => doc?.meta.hauptsystem === "web";
 
-// lib/kern/nkStatus.ts
+// ../Portal-ki/lib/kern/nkStatus.ts
 /**
 * Buchungskern: den Status einer eingefrorenen Abrechnung setzen - Nachbau von
 * Mod_Nebenkosten.NkAbrStatusSetzen (eine Abrechnung), NkAbrStatusAlle
@@ -22203,7 +22159,7 @@ function importZeileLoesen(doc, schluessel, umgebung) {
 	return true;
 }
 
-// lib/suche/index.ts
+// ../Portal-ki/lib/suche/index.ts
 /**
 * Globale Suche (Strg+K): ein Index über den geladenen Datenbestand und die
 * Sprungziele der Hilfe. Rein rechnend, ohne React - dieselbe Suche nutzt das
@@ -22410,7 +22366,7 @@ function sucheGlobal(index, eingabe, { hoechstens = 24, jeArt = 6, excelBetrieb 
 	return gekuerzt.slice(0, hoechstens);
 }
 
-// lib/chat/werkzeuge.ts
+// ../Portal-ki/lib/chat/werkzeuge.ts
 /**
 * Aktionsregister: was sich im Portal per Befehl oder Chat tun lässt.
 *
@@ -25913,7 +25869,7 @@ const WERKZEUGE = [
 ];
 const NACH_ID = new Map(WERKZEUGE.map((w) => [w.id, w]));
 
-// lib/einrichtung/verdecken.ts
+// ../Portal-ki/lib/einrichtung/verdecken.ts
 /** IBAN mit oder ohne Leerzeichen (DE: 22 Zeichen; andere Länder 15–34). */
 const IBAN = /\b[A-Z]{2}\d{2}(?: ?[A-Z0-9]{4}){2,7}(?: ?[A-Z0-9]{1,3})?\b/g;
 /** Datum hinter „geb.“, „geboren (am)“, „Geburtsdatum“, „*“ (deutsch oder ISO). */
@@ -25932,7 +25888,7 @@ function chatTextVerdecken(text) {
 	return ibanVerdecken(text).replace(GEBURT, (_m, wort) => `${wort} [GEBURTSDATUM]`).replace(STEUERID, (_m, wort) => `${wort} [STEUERID]`).replace(EMAIL, "[E-MAIL]").replace(TELEFON, "[TELEFON]");
 }
 
-// lib/mcp/server.ts
+// ../Portal-ki/lib/mcp/server.ts
 /**
 * ImmoLedger-MCP: Der eigene Verwaltungsbestand als MCP-Server für Claude Desktop, ChatGPT Desktop und Codex.
 * Läuft auf dem PC des Kunden (stdio), liest die full_backup_data.json aus dessen OneDrive-Ordner und bietet
